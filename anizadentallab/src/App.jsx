@@ -262,10 +262,6 @@ function App() {
 
       <main id="main">
         <section className="hero" id="top">
-          <div className="hero-media" aria-hidden="true">
-            <img src="/images/lab-crowns.jpg" alt="" />
-            <img src="/images/patient-consult.jpg" alt="" />
-          </div>
           <div className="hero-content">
             <p className="eyebrow">Lab precision. Patient-first dentistry.</p>
             <h1>
